@@ -177,19 +177,16 @@ body{font-family:"Inter",sans-serif;background:var(--bg);color:var(--text);}
 .tag.g{background:#f0fdf4;color:#15803d;border-color:#bbf7d0;}
 
 /* SKILLS */
-.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
 .sk-card{
   background:#fff;border-radius:12px;border:1px solid var(--border);
-  padding:18px 20px;box-shadow:0 2px 8px rgba(0,0,0,.04);
+  padding:16px 18px;box-shadow:0 2px 8px rgba(0,0,0,.04);
+  display:flex;align-items:center;gap:12px;
+  transition:transform .2s,box-shadow .2s;
 }
-.sk-row{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:10px;}
-.sk-pct{color:var(--accent);font-weight:700;}
-.bar-bg{height:6px;background:#f1f5f9;border-radius:99px;overflow:hidden;}
-.bar-fill{
-  height:100%;border-radius:99px;
-  background:linear-gradient(90deg,var(--accent),var(--accent2));
-  width:0%;transition:width 1.3s cubic-bezier(.4,0,.2,1);
-}
+.sk-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08);}
+.sk-icon{font-size:20px;flex-shrink:0;}
+.sk-row{font-size:13px;font-weight:600;color:var(--navy);line-height:1.4;}
 
 /* CERTS */
 .certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
@@ -295,7 +292,8 @@ footer span{color:var(--accent);}
   .photo-wrap{margin:0 auto;}
   .hero-stats{justify-content:center;}
   .hero-tags{justify-content:center;}
-  .skills-grid,.certs-grid,.edu-grid{grid-template-columns:1fr;}
+  .skills-grid{grid-template-columns:1fr 1fr;}
+  .certs-grid,.edu-grid{grid-template-columns:1fr;}
   .strengths-grid{grid-template-columns:1fr;}
   .proj-grid{grid-template-columns:1fr;}
   .interests-grid{grid-template-columns:1fr!important;}
@@ -672,6 +670,24 @@ footer span{color:var(--accent);}
       </div>
     </div>
 
+    <!-- Project 6: Local LLM -->
+    <div class="proj-card">
+      <div class="proj-header" style="background:linear-gradient(135deg,#0c1f1c,#0f3d36);">
+        <div class="proj-glow" style="background:radial-gradient(circle,rgba(45,212,191,.25) 0%,transparent 70%);"></div>
+        <div style="font-size:28px;margin-bottom:8px;">🖥️</div>
+        <div class="proj-name">Self-Hosted Local LLM</div>
+        <div class="proj-tag" style="color:#2dd4bf;">On-Premise AI &middot; Privacy-First</div>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">Deployed and ran open-source large language models (e.g. Llama, Mistral) fully <strong>locally</strong> on personal hardware — no cloud API, no data leaving the device. Configured quantized models, context tuning, and a local chat interface for private, offline AI assistance.</p>
+        <div class="proj-tags">
+          <span style="font-size:10px;font-weight:600;padding:2px 9px;border-radius:6px;background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;">Local LLM</span>
+          <span class="tag g">On-Premise AI</span>
+          <span class="tag b">Data Privacy</span>
+        </div>
+      </div>
+    </div>
+
   </div>
 
   <!-- Project 6: This Resume -->
@@ -704,14 +720,14 @@ footer span{color:var(--accent);}
   <div class="sec-eyebrow">Expertise</div>
   <div class="sec-title">Technical Skills</div>
   <div class="skills-grid">
-    <div class="sk-card"><div class="sk-row"><span>Cisco SD-WAN / Meraki</span></div><div class="bar-bg"><div class="bar-fill" data-w="95"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>Fortigate / UTM Firewall</span></div><div class="bar-bg"><div class="bar-fill" data-w="90"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>MPLS / VLAN Design</span></div><div class="bar-bg"><div class="bar-fill" data-w="88"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>Aruba Wireless</span></div><div class="bar-bg"><div class="bar-fill" data-w="85"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>Project Management (APAC)</span></div><div class="bar-bg"><div class="bar-fill" data-w="92"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>MS Teams Phone / UC</span></div><div class="bar-bg"><div class="bar-fill" data-w="80"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>Palo Alto / SASE</span></div><div class="bar-bg"><div class="bar-fill" data-w="75"></div></div></div>
-    <div class="sk-card"><div class="sk-row"><span>Budget &amp; Vendor Management</span></div><div class="bar-bg"><div class="bar-fill" data-w="85"></div></div></div>
+    <div class="sk-card"><span class="sk-icon">🌐</span><div class="sk-row">Cisco SD-WAN / Meraki</div></div>
+    <div class="sk-card"><span class="sk-icon">🛡️</span><div class="sk-row">Fortigate / UTM Firewall</div></div>
+    <div class="sk-card"><span class="sk-icon">🔗</span><div class="sk-row">MPLS / VLAN Design</div></div>
+    <div class="sk-card"><span class="sk-icon">📡</span><div class="sk-row">Aruba Wireless</div></div>
+    <div class="sk-card"><span class="sk-icon">🗂️</span><div class="sk-row">Project Management (APAC)</div></div>
+    <div class="sk-card"><span class="sk-icon">☎️</span><div class="sk-row">MS Teams Phone / UC</div></div>
+    <div class="sk-card"><span class="sk-icon">🔒</span><div class="sk-row">Palo Alto / SASE</div></div>
+    <div class="sk-card"><span class="sk-icon">💰</span><div class="sk-row">Budget &amp; Vendor Management</div></div>
   </div>
 </div>
 </div>
@@ -934,24 +950,6 @@ document.addEventListener('keydown',e=>{
 
 
 
-
-// ── Init ──
-window.addEventListener('DOMContentLoaded',()=>{
-  // Animate skill bars
-  setTimeout(()=>{
-    document.querySelectorAll('.bar-fill').forEach(b=>{b.style.width=b.dataset.w+'%';});
-  },500);
-});
-
-// Re-trigger bars on scroll into view
-const obs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){
-      e.target.querySelectorAll('.bar-fill').forEach(b=>{b.style.width=b.dataset.w+'%';});
-    }
-  });
-},{threshold:0.2});
-document.querySelectorAll('.skills-grid').forEach(el=>obs.observe(el));
 
 // Cert images
 const CERT_IMGS = {
